@@ -36,6 +36,6 @@ Shared files: `style.css` (all styling), `nav.js` (the Audit drop-down menu) and
 
 ## Editing later
 
-- **Team headshots:** in `index.html`, replace each `<div class="avatar">` with an `<img class="avatar">` (instructions are in a comment above the team cards).
+- **Team headshots:** the cards use small 400×400 copies (`team-<name>.jpg`). The full-size originals are also in the repo.
 - **Specials:** they live at the top of `script.js` (`SPECIALS`) and in the fallback list in `landing.html`.
 - **Colors and fonts:** the variables at the top of `style.css`.
