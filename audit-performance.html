@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Technical & Performance Audit | Welch Ave. Station Website Audit</title>
-  <meta name="description" content="Technical and performance audit of welchave.com: Lighthouse scores for all four pages on mobile and desktop, page weight, HTTPS, mobile layout and accessibility, with prioritized fixes.">
+  <meta name="description" content="Technical and performance audit of welchave.com: Lighthouse scores for all four pages on mobile and desktop, HTTPS, mobile layout and accessibility, with prioritized fixes.">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,7 +50,7 @@
         <div class="copy">
           <div class="eyebrow" style="color: var(--gold)">Website audit · 3 of 3</div>
           <h1 class="display h1" style="font-size: clamp(34px, 5vw, 60px)">Technical &amp;<br><span class="gold">performance.</span></h1>
-          <p class="lead">How fast, secure and technically sound welchave.com is. We ran Google Lighthouse three times on each page, on mobile and desktop, and report the median score.</p>
+          <p class="lead">We found the website exceeds expectations for speed performance and SEO. The areas of improvement are HTTPS, mobile, accessibility and best practices.</p>
           <dl class="audit-meta">
             <div><dt>Site</dt><dd>welchave.com</dd></div>
             <div><dt>Pages audited</dt><dd>Home, Location, Specials, Food</dd></div>
@@ -72,12 +72,26 @@
       </div>
     </section>
 
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Performance</div>
+          <h2 class="display h2" style="color: var(--royal)">What we found.</h2>
+        </div>
+        <div class="writeup">
+          <p>After reviewing the four pages, Home, Location, Specials, and Food, we found the website exceeds expectations for speed performance and SEO. Across the tests we ran for mobile and desktop, every page scored highly for fast load times, strong optimization, and SEO structure. The pages tested did not have any excess files and had minimal errors. All of this helped make using the website feel fast and clean.</p>
+          <p>The areas of improvement are securing the website over HTTPS, making the website responsive for mobile devices, and increasing accessibility and best practices. Securing the website over HTTPS will make the website safer for users to visit and help build trust with them. This will also eliminate browser warnings that discourage visitors from accessing the site. Currently, all pages, when viewed on mobile, are the desktop version shrunk down to fit on the smaller display. The page does not fill the screen and is too small to read. Optimizing for mobile allows users to use the site on their phone.</p>
+          <p>From the test that we ran, the accessibility and best practices scores were low. To fix this, add alt text, make sure that links are distinguishable for users to click on, and optimize the code to new coding practices, including the doctype.</p>
+          <p class="by">— John Pezley, performance audit</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section bg-bone">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">Lighthouse scores</div>
           <h2 class="display h2" style="color: var(--royal)">Fast, but not accessible.</h2>
-          <p class="lead">Every page scored 93 or higher for performance, but accessibility ranged from 63 to 88 and best practices from 70 to 78.</p>
         </div>
         <div class="table-wrap">
           <table class="lh-table">
@@ -94,7 +108,7 @@
             </tbody>
           </table>
         </div>
-        <p class="small table-note">Median of three tests per page and device, out of 100. Lighthouse rates 90–100 as good, 50–89 as needs improvement and below 50 as poor.</p>
+        <p class="small table-note">Median of three tests per page and device, out of 100.</p>
       </div>
     </section>
 
@@ -106,49 +120,20 @@
         </div>
         <div class="table-wrap">
           <table class="detail-table">
-            <thead><tr><th scope="col">Page</th><th scope="col" class="num">Requests</th><th scope="col" class="num">Size</th><th scope="col" class="num">Load time</th><th scope="col">Largest file</th><th scope="col">Console errors</th></tr></thead>
+            <thead><tr><th scope="col">Page</th><th scope="col" class="num">Requests</th><th scope="col" class="num">Transferred</th><th scope="col" class="num">Load time</th><th scope="col">Largest file</th><th scope="col">Errors</th></tr></thead>
             <tbody>
-              <tr><td><strong>Home</strong></td><td class="num">14</td><td class="num">390 KB</td><td class="num">0.45 s</td><td>The stock drink photo (pour.png)</td><td><span class="no">3</span>, including a missing analytics script</td></tr>
-              <tr><td><strong>Location</strong></td><td class="num">74</td><td class="num">1.8 MB</td><td class="num">2.65 s</td><td>Google Map images</td><td>0</td></tr>
-              <tr><td><strong>Specials</strong></td><td class="num">11</td><td class="num">291 KB</td><td class="num">0.26 s</td><td>Site icon and scripts</td><td>0</td></tr>
-              <tr><td><strong>Food</strong></td><td class="num">19</td><td class="num">659 KB</td><td class="num">0.18 s</td><td>The PDF menu</td><td>0</td></tr>
+              <tr><td><strong>Home</strong></td><td class="num">14</td><td class="num">390 KB</td><td class="num">0.45 s</td><td>pour.png</td><td><span class="no">3</span>, including a missing analytics script (404)</td></tr>
+              <tr><td><strong>Location</strong></td><td class="num">74</td><td class="num">1.8 MB</td><td class="num">2.65 s</td><td>Google Maps images</td><td>0</td></tr>
+              <tr><td><strong>Specials</strong></td><td class="num">11</td><td class="num">291 KB</td><td class="num">0.26 s</td><td>favicon.ico</td><td>0</td></tr>
+              <tr><td><strong>Food</strong></td><td class="num">19</td><td class="num">659 KB</td><td class="num">0.18 s</td><td>Pizza Pit menu PDF</td><td>0</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="small table-note">All four pages are served over plain HTTP, not HTTPS, and none has a mobile layout: phones get the desktop page shrunk down to fit.</p>
+        <p class="small table-note">Served over HTTPS: no, on all four pages. Mobile responsiveness: not optimized for phones on all four pages; content is too small and does not use space fully.</p>
       </div>
     </section>
 
     <section class="section bg-bone">
-      <div class="container">
-        <div class="section-head">
-          <div class="eyebrow">Findings</div>
-          <h2 class="display h2" style="color: var(--royal)">What we found.</h2>
-        </div>
-        <div class="findings">
-          <div class="card finding good">
-            <h3>What's working</h3>
-            <ul class="marks">
-              <li><span><strong>Fast everywhere.</strong> Performance scored 93 to 100 on every page, on mobile and desktop.</span></li>
-              <li><span><strong>Solid basic SEO.</strong> Lighthouse's SEO checks scored 90 or 91 on every page.</span></li>
-              <li><span><strong>Lean pages.</strong> Apart from Location's embedded map, pages load few files and little data.</span></li>
-            </ul>
-          </div>
-          <div class="card finding bad">
-            <h3>What needs fixing</h3>
-            <ul class="marks">
-              <li><span><strong>No HTTPS.</strong> Every page shows a "Not Secure" warning, which turns visitors away and can hurt search rankings.</span></li>
-              <li><span><strong>No mobile layout.</strong> Phones get a shrunk desktop page that doesn't fill the screen and is too small to read.</span></li>
-              <li><span><strong>Low accessibility.</strong> As low as 63 on the Location page. Images have no alt text, and links are hard to tell apart from regular text.</span></li>
-              <li><span><strong>Outdated code.</strong> Best practices scored 70 to 78. The home page also has 3 console errors from a missing analytics script.</span></li>
-              <li><span><strong>A heavy Location page.</strong> The embedded map makes it load 74 requests and 1.8 MB, about 10 times more than the other pages.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section bg-white">
       <div class="container">
         <div class="section-head">
           <div class="eyebrow">Recommendations</div>
@@ -157,33 +142,28 @@
         <ol class="recs">
           <li>
             <span class="prio high">High priority</span>
-            <h3>Turn on HTTPS</h3>
-            <p>Most hosts offer a free security certificate. Redirect every http:// address to https:// so the "Not Secure" warning disappears.</p>
+            <h3>Secure the website over HTTPS</h3>
+            <p>Securing the website over HTTPS will make the website safer for users to visit and help build trust with them. This will also eliminate browser warnings that discourage visitors from accessing the site.</p>
           </li>
           <li>
             <span class="prio high">High priority</span>
-            <h3>Build a mobile layout</h3>
-            <p>Add a mobile viewport and a layout that adapts to any screen, so the site works on the phones most visitors use.</p>
+            <h3>Make the website responsive for mobile</h3>
+            <p>Currently, all pages, when viewed on mobile, are the desktop version shrunk down. Optimizing for mobile allows users to use the site on their phone.</p>
           </li>
           <li>
             <span class="prio medium">Medium priority</span>
-            <h3>Fix accessibility</h3>
-            <p>Add alt text to every image, make links stand out from regular text, and update the code to current standards, including the doctype.</p>
+            <h3>Increase accessibility and best practices</h3>
+            <p>Add alt text, make sure that links are distinguishable for users to click on, and optimize the code to new coding practices, including the doctype.</p>
           </li>
           <li>
             <span class="prio low">Low priority</span>
             <h3>Fix the home page errors</h3>
-            <p>Remove or repair the broken analytics script that causes the three console errors.</p>
+            <p>The home page has 3 errors, including a missing analytics script that returns a 404.</p>
           </li>
           <li>
             <span class="prio low">Low priority</span>
             <h3>Lighten the Location page</h3>
-            <p>Swap the embedded map for a map image that links to Google Maps, cutting most of its 1.8 MB.</p>
-          </li>
-          <li>
-            <span class="prio low">Low priority</span>
-            <h3>Re-test after each change</h3>
-            <p>Run Lighthouse again on mobile and desktop after every fix to confirm the scores go up.</p>
+            <p>Its embedded Google Maps makes it load 74 requests and 1.8 MB, far more than any other page.</p>
           </li>
         </ol>
       </div>
@@ -203,7 +183,7 @@
             <li><span>Served over HTTPS through GitHub Pages</span></li>
             <li><span>A responsive layout that fits phones without zooming</span></li>
             <li><span>Alt text on every image</span></li>
-            <li><span>Links and buttons that stand out clearly</span></li>
+            <li><span>Links and buttons that are easy to tell apart</span></li>
             <li><span>A valid HTML5 doctype</span></li>
           </ul>
         </div>

@@ -884,6 +884,12 @@ div.avatar {
 .audit-link:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,26,46,.12); color: var(--night); }
 .audit-link .go { margin-top: auto; font-weight: 700; color: var(--mural); }
 
+/* Team write-ups quoted from the audit report */
+.writeup { max-width: 860px; display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 1.65; }
+.writeup p { margin: 0; }
+.writeup .by { font-size: 14px; font-weight: 700; letter-spacing: 1px; color: var(--muted); }
+.table-wrap + .writeup { margin-top: 24px; }
+
 /* Audit evidence tables */
 .table-note { margin: 10px 0 0; }
 td .no, .no { color: #B3261E; font-weight: 700; }
