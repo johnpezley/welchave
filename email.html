@@ -23,6 +23,17 @@
       <nav aria-label="Project">
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <details class="nav-drop">
+              <summary>Audit</summary>
+              <ul class="drop">
+                <li><a href="audit.html">Summary for the owner</a></li>
+                <li><a href="audit-ui-ux.html">UI &amp; UX</a></li>
+                <li><a href="audit-seo.html">SEO</a></li>
+                <li><a href="audit-performance.html">Technical &amp; performance</a></li>
+              </ul>
+            </details>
+          </li>
           <li><a href="ads.html">Ads</a></li>
           <li><a href="landing.html">Landing</a></li>
           <li><a href="email.html" aria-current="page">Email</a></li>
@@ -318,6 +329,78 @@
         </div>
       </div>
     </section>
+
+    <!-- STEP 4 · CONVERSION STRATEGY -->
+    <section id="conversion" class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Step 4 · Conversion strategy</div>
+          <h2 class="display h2" style="color: var(--royal)">From inbox to bar stool.</h2>
+          <p class="lead">An email only works if it brings people through the door. Here's how each email turns a subscriber into a visit, and how we'll measure it.</p>
+        </div>
+
+        <h3 class="sub-title">The conversion path</h3>
+        <ol class="steps">
+          <li><b>Open</b><span>A short, specific subject line and preview text get the email opened.</span></li>
+          <li><b>Click</b><span>"See tonight's specials" opens the landing page, tagged <code>utm_source=email</code> so we can tell email visits apart from ad visits.</span></li>
+          <li><b>Plan the night</b><span>On the landing page, they check the day's specials, get directions or tap to call.</span></li>
+          <li><b>Visit &amp; redeem</b><span>Each subscriber's free-slice voucher has its own code. A redeemed code is a completed conversion: an email that turned into a visit.</span></li>
+        </ol>
+
+        <h3 class="sub-title">Welcome series: the first three weeks</h3>
+        <p class="sub-lead">New subscribers are the most engaged, so they get a short welcome series before the regular weekly email.</p>
+        <div class="table-wrap">
+          <table class="series">
+            <thead><tr><th scope="col">When</th><th scope="col">Email</th><th scope="col">Subject line</th><th scope="col">Goal</th></tr></thead>
+            <tbody>
+              <tr><td>Right after confirming</td><td><strong>Welcome</strong></td><td>Your free slice is inside</td><td>Deliver the voucher and confirm the sign-up</td></tr>
+              <tr><td>Day 3</td><td><strong>How Welch works</strong></td><td>No cover, every night. Here's how.</td><td>Explain no cover, a deal every night and free pool Monday to Wednesday</td></tr>
+              <tr><td>Day 7</td><td><strong>First weekly specials</strong></td><td>Free pool and $1.50 pints this week</td><td>Start the weekly habit (the email previewed above)</td></tr>
+              <tr><td>Day 21</td><td><strong>Bring your crew</strong></td><td>Bring your crew on game day</td><td>Grow the list with forward-to-a-friend and promote group visits</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="sub-lead" style="margin-top: 12px">Two triggered emails run on their own: a <strong>birthday email</strong> a week before each subscriber's birthday ("Your birthday drink is waiting"), and a <strong>re-engagement email</strong> after three months without an open ("Still want Welch specials?").</p>
+
+        <div class="conv-grid">
+          <div class="card">
+            <h3>Subject lines we'll A/B test</h3>
+            <p>We'll test the weekly email's subject line on a small part of the list, then send the winner to everyone else.</p>
+            <ul class="ab">
+              <li><span class="ab-tag">A</span> Free pool and $1.50 pints this week</li>
+              <li><span class="ab-tag">B</span> This week at Welch: $1.50 pints</li>
+              <li><span class="ab-tag">C</span> Your Welch specials for the week</li>
+            </ul>
+            <p class="small">Each version goes to 10% of the list. After four hours, the one with the highest open rate goes to the other 70%. Every option is 4 to 7 words, with no all-caps and no exclamation marks.</p>
+          </div>
+          <div class="card">
+            <h3>Keeping the list healthy</h3>
+            <ul class="checks">
+              <li><span><strong>Double opt-in</strong> on every sign-up, so only real, interested people join</span></li>
+              <li><span><strong>Hard bounces</strong> removed right away, and soft bounces after four in a row</span></li>
+              <li><span><strong>Inactive subscribers</strong> get the re-engagement email, then are removed if they still don't open</span></li>
+              <li><span><strong>Unsubscribes</strong> honored immediately, with one click and no login</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-title">How we'll measure it</h3>
+        <div class="table-wrap">
+          <table class="kpis">
+            <thead><tr><th scope="col">Metric</th><th scope="col">How it's calculated</th><th scope="col">What it tells us</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Delivery rate</strong></td><td>Delivered ÷ sent</td><td>Whether the list is clean and emails reach inboxes</td></tr>
+              <tr><td><strong>Open rate</strong></td><td>Opened ÷ delivered</td><td>How well the subject line and sender name work</td></tr>
+              <tr><td><strong>Click rate</strong></td><td>Clicks ÷ delivered</td><td>How many readers head to the landing page</td></tr>
+              <tr><td><strong>Click-to-open rate</strong></td><td>Clicks ÷ opened</td><td>How convincing the email body and button are</td></tr>
+              <tr class="highlight"><td><strong>Conversion rate</strong></td><td>Vouchers redeemed ÷ clicks</td><td>How many clicks turn into visits to the bar</td></tr>
+              <tr><td><strong>Churn rate</strong></td><td>Unsubscribes ÷ subscribers</td><td>Whether we're sending too often or off-target</td></tr>
+              <tr><td><strong>List growth</strong></td><td>New sign-ups ÷ current subscribers</td><td>Whether the three collection channels are working</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Pop-ups opened by the privacy policy and unsubscribe links (no JavaScript needed) -->
@@ -355,7 +438,7 @@
         <img src="dog-white.png" alt="" width="60" height="35">
         <div><strong>Welch Ave. Station</strong><br>Digital Marketing class project · Ivy College of Business · Fall 2026</div>
       </div>
-      <div><a href="index.html">Home</a> · <a href="ads.html">Ads</a> · <a href="landing.html">Landing</a> · <a href="email.html">Email</a></div>
+      <div class="footer-links"><a href="index.html">Home</a> · <a href="audit.html">Audit summary</a> · <a href="audit-ui-ux.html">UI &amp; UX audit</a> · <a href="audit-seo.html">SEO audit</a> · <a href="audit-performance.html">Performance audit</a> · <a href="ads.html">Ads</a> · <a href="landing.html">Landing</a> · <a href="email.html">Email</a></div>
     </div>
   </footer>
 
@@ -431,5 +514,6 @@
 
     })();
   </script>
+  <script src="nav.js"></script>
 </body>
 </html>

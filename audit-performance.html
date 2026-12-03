@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical & Performance Audit | Welch Ave. Station Website Audit</title>
+  <meta name="description" content="Technical and performance audit of welchave.com: Lighthouse scores for all four pages on mobile and desktop, page weight, HTTPS, mobile layout and accessibility, with prioritized fixes.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Graduate&family=Libre+Franklin:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="dog-white.png" alt="" width="56" height="33">
+        <span>Welch Ave. Station<small>Digital Marketing Project</small></span>
+      </a>
+      <nav aria-label="Project">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <details class="nav-drop">
+              <summary aria-current="page">Audit</summary>
+              <ul class="drop">
+                <li><a href="audit.html">Summary for the owner</a></li>
+                <li><a href="audit-ui-ux.html">UI &amp; UX</a></li>
+                <li><a href="audit-seo.html">SEO</a></li>
+                <li><a href="audit-performance.html" aria-current="page">Technical &amp; performance</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="ads.html">Ads</a></li>
+          <li><a href="landing.html">Landing</a></li>
+          <li><a href="email.html">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <section class="page-hero audit-hero">
+      <div class="container">
+        <div class="copy">
+          <div class="eyebrow" style="color: var(--gold)">Website audit · 3 of 3</div>
+          <h1 class="display h1" style="font-size: clamp(34px, 5vw, 60px)">Technical &amp;<br><span class="gold">performance.</span></h1>
+          <p class="lead">How fast, secure and technically sound welchave.com is. We ran Google Lighthouse three times on each page, on mobile and desktop, and report the median score.</p>
+          <dl class="audit-meta">
+            <div><dt>Site</dt><dd>welchave.com</dd></div>
+            <div><dt>Pages audited</dt><dd>Home, Location, Specials, Food</dd></div>
+            <div><dt>Audited by</dt><dd>John Pezley</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <section class="audit-tabbar">
+      <div class="container">
+        <nav class="audit-tabs" aria-label="Audit pages">
+          <a href="audit.html"><span>★</span> Summary</a>
+          <a href="audit-ui-ux.html"><span>1</span> UI &amp; UX</a>
+          <a href="audit-seo.html"><span>2</span> SEO</a>
+          <a href="audit-performance.html" aria-current="page"><span>3</span> Technical &amp; performance</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Lighthouse scores</div>
+          <h2 class="display h2" style="color: var(--royal)">Fast, but not accessible.</h2>
+          <p class="lead">Every page scored 93 or higher for performance, but accessibility ranged from 63 to 88 and best practices from 70 to 78.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="lh-table">
+            <thead><tr><th scope="col">Page</th><th scope="col">Device</th><th scope="col" class="num">Performance</th><th scope="col" class="num">Accessibility</th><th scope="col" class="num">Best practices</th><th scope="col" class="num">SEO</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Home</strong></td><td>Desktop</td><td class="num">99</td><td class="num">88</td><td class="num">70</td><td class="num">91</td></tr>
+              <tr><td></td><td>Mobile</td><td class="num">93</td><td class="num">88</td><td class="num">70</td><td class="num">91</td></tr>
+              <tr><td><strong>Location</strong></td><td>Desktop</td><td class="num">100</td><td class="num"><span class="no">63</span></td><td class="num">74</td><td class="num">90</td></tr>
+              <tr><td></td><td>Mobile</td><td class="num">100</td><td class="num"><span class="no">63</span></td><td class="num">74</td><td class="num">90</td></tr>
+              <tr><td><strong>Specials</strong></td><td>Desktop</td><td class="num">100</td><td class="num">84</td><td class="num">78</td><td class="num">90</td></tr>
+              <tr><td></td><td>Mobile</td><td class="num">97</td><td class="num">84</td><td class="num">78</td><td class="num">90</td></tr>
+              <tr><td><strong>Food</strong></td><td>Desktop</td><td class="num">100</td><td class="num">76</td><td class="num">78</td><td class="num">90</td></tr>
+              <tr><td></td><td>Mobile</td><td class="num">100</td><td class="num">76</td><td class="num">78</td><td class="num">90</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small table-note">Median of three tests per page and device, out of 100. Lighthouse rates 90–100 as good, 50–89 as needs improvement and below 50 as poor.</p>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Page details</div>
+          <h2 class="display h2" style="color: var(--royal)">What each page loads.</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="detail-table">
+            <thead><tr><th scope="col">Page</th><th scope="col" class="num">Requests</th><th scope="col" class="num">Size</th><th scope="col" class="num">Load time</th><th scope="col">Largest file</th><th scope="col">Console errors</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Home</strong></td><td class="num">14</td><td class="num">390 KB</td><td class="num">0.45 s</td><td>The stock drink photo (pour.png)</td><td><span class="no">3</span>, including a missing analytics script</td></tr>
+              <tr><td><strong>Location</strong></td><td class="num">74</td><td class="num">1.8 MB</td><td class="num">2.65 s</td><td>Google Map images</td><td>0</td></tr>
+              <tr><td><strong>Specials</strong></td><td class="num">11</td><td class="num">291 KB</td><td class="num">0.26 s</td><td>Site icon and scripts</td><td>0</td></tr>
+              <tr><td><strong>Food</strong></td><td class="num">19</td><td class="num">659 KB</td><td class="num">0.18 s</td><td>The PDF menu</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small table-note">All four pages are served over plain HTTP, not HTTPS, and none has a mobile layout: phones get the desktop page shrunk down to fit.</p>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Findings</div>
+          <h2 class="display h2" style="color: var(--royal)">What we found.</h2>
+        </div>
+        <div class="findings">
+          <div class="card finding good">
+            <h3>What's working</h3>
+            <ul class="marks">
+              <li><span><strong>Fast everywhere.</strong> Performance scored 93 to 100 on every page, on mobile and desktop.</span></li>
+              <li><span><strong>Solid basic SEO.</strong> Lighthouse's SEO checks scored 90 or 91 on every page.</span></li>
+              <li><span><strong>Lean pages.</strong> Apart from Location's embedded map, pages load few files and little data.</span></li>
+            </ul>
+          </div>
+          <div class="card finding bad">
+            <h3>What needs fixing</h3>
+            <ul class="marks">
+              <li><span><strong>No HTTPS.</strong> Every page shows a "Not Secure" warning, which turns visitors away and can hurt search rankings.</span></li>
+              <li><span><strong>No mobile layout.</strong> Phones get a shrunk desktop page that doesn't fill the screen and is too small to read.</span></li>
+              <li><span><strong>Low accessibility.</strong> As low as 63 on the Location page. Images have no alt text, and links are hard to tell apart from regular text.</span></li>
+              <li><span><strong>Outdated code.</strong> Best practices scored 70 to 78. The home page also has 3 console errors from a missing analytics script.</span></li>
+              <li><span><strong>A heavy Location page.</strong> The embedded map makes it load 74 requests and 1.8 MB, about 10 times more than the other pages.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Recommendations</div>
+          <h2 class="display h2" style="color: var(--royal)">What we'd fix, in order.</h2>
+        </div>
+        <ol class="recs">
+          <li>
+            <span class="prio high">High priority</span>
+            <h3>Turn on HTTPS</h3>
+            <p>Most hosts offer a free security certificate. Redirect every http:// address to https:// so the "Not Secure" warning disappears.</p>
+          </li>
+          <li>
+            <span class="prio high">High priority</span>
+            <h3>Build a mobile layout</h3>
+            <p>Add a mobile viewport and a layout that adapts to any screen, so the site works on the phones most visitors use.</p>
+          </li>
+          <li>
+            <span class="prio medium">Medium priority</span>
+            <h3>Fix accessibility</h3>
+            <p>Add alt text to every image, make links stand out from regular text, and update the code to current standards, including the doctype.</p>
+          </li>
+          <li>
+            <span class="prio low">Low priority</span>
+            <h3>Fix the home page errors</h3>
+            <p>Remove or repair the broken analytics script that causes the three console errors.</p>
+          </li>
+          <li>
+            <span class="prio low">Low priority</span>
+            <h3>Lighten the Location page</h3>
+            <p>Swap the embedded map for a map image that links to Google Maps, cutting most of its 1.8 MB.</p>
+          </li>
+          <li>
+            <span class="prio low">Low priority</span>
+            <h3>Re-test after each change</h3>
+            <p>Run Lighthouse again on mobile and desktop after every fix to confirm the scores go up.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section bg-royal on-dark">
+      <div class="container grid-2">
+        <div class="section-head" style="margin: 0">
+          <div class="eyebrow">Put to work</div>
+          <h2 class="display h2">How our landing page <span class="gold">applies it.</span></h2>
+          <p class="lead">Our landing page is built on these technical basics, so it's secure, works on any phone and stays fast.</p>
+          <div class="btn-row"><a class="btn btn-gold" href="landing.html">Open the landing page</a></div>
+        </div>
+        <div class="card">
+          <h3>Fixed on the landing page</h3>
+          <ul class="checks">
+            <li><span>Served over HTTPS through GitHub Pages</span></li>
+            <li><span>A responsive layout that fits phones without zooming</span></li>
+            <li><span>Alt text on every image</span></li>
+            <li><span>Links and buttons that stand out clearly</span></li>
+            <li><span>A valid HTML5 doctype</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white audit-pager">
+      <div class="container">
+        <div class="pager"><a class="btn btn-outline-dark" href="audit-seo.html">← SEO audit</a><a class="btn btn-blue" href="ads.html">Next: Display ads →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="stripe" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand-line">
+        <img src="dog-white.png" alt="" width="60" height="35">
+        <div><strong>Welch Ave. Station</strong><br>Digital Marketing class project · Ivy College of Business · Fall 2026</div>
+      </div>
+      <div class="footer-links"><a href="index.html">Home</a> · <a href="audit.html">Audit summary</a> · <a href="audit-ui-ux.html">UI &amp; UX audit</a> · <a href="audit-seo.html">SEO audit</a> · <a href="audit-performance.html">Performance audit</a> · <a href="ads.html">Ads</a> · <a href="landing.html">Landing</a> · <a href="email.html">Email</a></div>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>

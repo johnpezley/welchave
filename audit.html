@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Audit Summary | Welch Ave. Station</title>
+  <meta name="description" content="A short report to Welch Ave. Station's owner: what our website audit found and the four quick fixes to make first.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Graduate&family=Libre+Franklin:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="dog-white.png" alt="" width="56" height="33">
+        <span>Welch Ave. Station<small>Digital Marketing Project</small></span>
+      </a>
+      <nav aria-label="Project">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <details class="nav-drop">
+              <summary aria-current="page">Audit</summary>
+              <ul class="drop">
+                <li><a href="audit.html" aria-current="page">Summary for the owner</a></li>
+                <li><a href="audit-ui-ux.html">UI &amp; UX</a></li>
+                <li><a href="audit-seo.html">SEO</a></li>
+                <li><a href="audit-performance.html">Technical &amp; performance</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="ads.html">Ads</a></li>
+          <li><a href="landing.html">Landing</a></li>
+          <li><a href="email.html">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <section class="page-hero audit-hero">
+      <div class="container">
+        <div class="copy">
+          <div class="eyebrow" style="color: var(--gold)">Website audit · Report to the owner</div>
+          <h1 class="display h1" style="font-size: clamp(34px, 5vw, 60px)">What we found on<br><span class="gold">welchave.com.</span></h1>
+          <p class="lead">A short summary for Welch Ave. Station's owner, followed by the four fixes we'd make first. The full evidence for each part of the audit is on the three pages that follow.</p>
+          <dl class="audit-meta">
+            <div><dt>Site</dt><dd>welchave.com</dd></div>
+            <div><dt>Pages audited</dt><dd>Home, Location, Specials, Food</dd></div>
+            <div><dt>Team</dt><dd>Jack Norby, Jose Velazquez, Carlos Rodríguez, Kaden Klein, John Pezley</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <section class="audit-tabbar">
+      <div class="container">
+        <nav class="audit-tabs" aria-label="Audit pages">
+          <a href="audit.html" aria-current="page"><span>★</span> Summary</a>
+          <a href="audit-ui-ux.html"><span>1</span> UI &amp; UX</a>
+          <a href="audit-seo.html"><span>2</span> SEO</a>
+          <a href="audit-performance.html"><span>3</span> Technical &amp; performance</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The short version</div>
+          <h2 class="display h2" style="color: var(--royal)">A fast site that's losing customers.</h2>
+        </div>
+        <div class="owner-summary">
+          <p>Welch Ave. Station's website loads fast, and Google can find every page. But it's turning people away before they ever see the bar.</p>
+          <p>Browsers warn visitors that the site is <strong>"Not Secure,"</strong> and some of our team could only open it in a private window. On phones, every page is a shrunk-down desktop page that's too small to read. None of the four pages we audited has a <strong>search description</strong>, so Google writes its own, and Google is still showing customers a <strong>Pizza Pit menu from 2012</strong>. The Music page displays <strong>raw developer code</strong>, and the "This Just In..." box on the home page is empty.</p>
+          <p>Each of these is a small, specific fix. Together they'd make the site safe, readable and up to date, without the cost of a full redesign.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">At a glance</div>
+          <h2 class="display h2" style="color: var(--royal)">Four problems, in numbers.</h2>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>0 of 4</b><span>Audited pages served over HTTPS, so every page shows a "Not Secure" warning</span></div>
+          <div class="stat"><b>0 of 4</b><span>Pages that fit a phone screen; all are shrunk desktop pages</span></div>
+          <div class="stat"><b>0 of 4</b><span>Pages with a search (meta) description</span></div>
+          <div class="stat"><b>2012</b><span>Year of the Pizza Pit menu Google still shows in search results</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Fix these first</div>
+          <h2 class="display h2" style="color: var(--royal)">Four quick wins, in order.</h2>
+          <p class="lead">We ranked these by how much they help customers compared with how much they cost. All four can be done without redesigning the site.</p>
+        </div>
+        <ol class="quick-wins">
+          <li>
+            <div class="qw-num">1</div>
+            <div class="qw-body">
+              <h3>Turn on HTTPS</h3>
+              <p>The "Not Secure" warning scares people off before they see anything, and some of us had to use a private window just to open the site. Most web hosts offer a free security certificate, so this is a quick fix with the biggest payoff.</p>
+              <div class="qw-tags"><span>Effort: <b>Low</b></span><span>Impact: <b>High</b></span></div>
+            </div>
+          </li>
+          <li>
+            <div class="qw-num">2</div>
+            <div class="qw-body">
+              <h3>Remove what's outdated or broken</h3>
+              <p>Ask Google to drop the 2012 Pizza Pit menu (pizzapitmenu2012.pdf), delete the raw code on the Music page, and fill or remove the empty "This Just In..." box. These are the details that make the site look abandoned.</p>
+              <div class="qw-tags"><span>Effort: <b>Low</b></span><span>Impact: <b>High</b></span></div>
+            </div>
+          </li>
+          <li>
+            <div class="qw-num">3</div>
+            <div class="qw-body">
+              <h3>Add a search description to every page</h3>
+              <p>Four short descriptions, about 150 characters each, using searches people actually type, like "bars in Ames" and "Ames happy hour." This controls what customers read in Google. Ready-to-use text is on the <a href="audit-seo.html#titles">SEO page</a>.</p>
+              <div class="qw-tags"><span>Effort: <b>Low</b></span><span>Impact: <b>Medium</b></span></div>
+            </div>
+          </li>
+          <li>
+            <div class="qw-num">4</div>
+            <div class="qw-body">
+              <h3>Make the site readable on phones</h3>
+              <p>A layout that adapts to the screen, so the specials, address and phone number are readable without pinching and zooming. Most people looking for a bar tonight are on their phone.</p>
+              <div class="qw-tags"><span>Effort: <b>Medium</b></span><span>Impact: <b>High</b></span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">After the quick wins</div>
+          <h2 class="display h2" style="color: var(--royal)">Longer-term improvements.</h2>
+        </div>
+        <ul class="checks later">
+          <li><span><strong>Put the phone number and navigation on every page.</strong> The Specials and Food pages have no phone number, and the Location, Specials and Food pages have no way back to the rest of the site.</span></li>
+          <li><span><strong>Tell visitors why to choose Welch on the home page.</strong> No cover, the lowest regular prices in Campustown and a deal every night are currently mentioned only on the Specials page.</span></li>
+          <li><span><strong>Replace the PDF menu with a text menu</strong> that's easy to read on a phone and can be found in search.</span></li>
+          <li><span><strong>Add more useful text and real photos.</strong> The home page has about 33 words and the Food page about 49, and the only photo looks like stock.</span></li>
+          <li><span><strong>Redesign the site</strong> once the basics are fixed. Our <a href="landing.html">landing page</a> shows what a modern, mobile-friendly Welch page can look like.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The full audit</div>
+          <h2 class="display h2" style="color: var(--royal)">See the evidence.</h2>
+        </div>
+        <div class="audit-links">
+          <a class="card card-top audit-link" href="audit-ui-ux.html">
+            <span class="tag">Part 1</span>
+            <h3>UI &amp; UX</h3>
+            <p>How the site looks and how easy it is to use, including every team member's timed visitor tasks.</p>
+            <span class="go">Read the full audit →</span>
+          </a>
+          <a class="card card-top audit-link" href="audit-seo.html">
+            <span class="tag">Part 2</span>
+            <h3>SEO</h3>
+            <p>How customers find the site in Google: search phrases, page titles, descriptions and indexing.</p>
+            <span class="go">Read the full audit →</span>
+          </a>
+          <a class="card card-top audit-link" href="audit-performance.html">
+            <span class="tag">Part 3</span>
+            <h3>Technical &amp; performance</h3>
+            <p>Lighthouse scores for speed, accessibility and best practices, plus HTTPS and mobile.</p>
+            <span class="go">Read the full audit →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="stripe" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand-line">
+        <img src="dog-white.png" alt="" width="60" height="35">
+        <div><strong>Welch Ave. Station</strong><br>Digital Marketing class project · Ivy College of Business · Fall 2026</div>
+      </div>
+      <div class="footer-links"><a href="index.html">Home</a> · <a href="audit.html">Audit summary</a> · <a href="audit-ui-ux.html">UI &amp; UX audit</a> · <a href="audit-seo.html">SEO audit</a> · <a href="audit-performance.html">Performance audit</a> · <a href="ads.html">Ads</a> · <a href="landing.html">Landing</a> · <a href="email.html">Email</a></div>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>

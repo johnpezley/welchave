@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI & UX Audit | Welch Ave. Station Website Audit</title>
+  <meta name="description" content="User interface and user experience audit of welchave.com: a page-by-page element review, every team member's visitor task times, and prioritized fixes.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Graduate&family=Libre+Franklin:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-nav">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="dog-white.png" alt="" width="56" height="33">
+        <span>Welch Ave. Station<small>Digital Marketing Project</small></span>
+      </a>
+      <nav aria-label="Project">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <details class="nav-drop">
+              <summary aria-current="page">Audit</summary>
+              <ul class="drop">
+                <li><a href="audit.html">Summary for the owner</a></li>
+                <li><a href="audit-ui-ux.html" aria-current="page">UI &amp; UX</a></li>
+                <li><a href="audit-seo.html">SEO</a></li>
+                <li><a href="audit-performance.html">Technical &amp; performance</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="ads.html">Ads</a></li>
+          <li><a href="landing.html">Landing</a></li>
+          <li><a href="email.html">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="stripe" aria-hidden="true"></div>
+
+  <main id="main">
+
+    <section class="page-hero audit-hero">
+      <div class="container">
+        <div class="copy">
+          <div class="eyebrow" style="color: var(--gold)">Website audit · 1 of 3</div>
+          <h1 class="display h1" style="font-size: clamp(34px, 5vw, 60px)">User interface &amp;<br><span class="gold">user experience.</span></h1>
+          <p class="lead">How welchave.com looks and how easy it is to use. Jack reviewed each page's design elements. Jose and Carlos led the experience review, where all five of us timed ourselves completing three common visitor tasks.</p>
+          <dl class="audit-meta">
+            <div><dt>Site</dt><dd>welchave.com</dd></div>
+            <div><dt>Pages audited</dt><dd>Home, Location, Specials, Food</dd></div>
+            <div><dt>Audited by</dt><dd>Jack Norby (user interface), Jose Velazquez &amp; Carlos Rodríguez (user experience)</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+
+    <section class="audit-tabbar">
+      <div class="container">
+        <nav class="audit-tabs" aria-label="Audit pages">
+          <a href="audit.html"><span>★</span> Summary</a>
+          <a href="audit-ui-ux.html" aria-current="page"><span>1</span> UI &amp; UX</a>
+          <a href="audit-seo.html"><span>2</span> SEO</a>
+          <a href="audit-performance.html"><span>3</span> Technical &amp; performance</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">User interface</div>
+          <h2 class="display h2" style="color: var(--royal)">Page by page.</h2>
+          <p class="lead">The only thing consistent across all four pages is the bright blue background with a white content box. Everything else changes from page to page.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="ui-table">
+            <thead><tr><th scope="col">Element</th><th scope="col">Home</th><th scope="col">Location</th><th scope="col">Specials</th><th scope="col">Food</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Header &amp; logo</strong></td><td>Bar name, tagline and two dog logos</td><td>Missing</td><td>Missing</td><td>Missing</td></tr>
+              <tr><td><strong>Navigation</strong></td><td>Nine buttons on the left</td><td>None back to other pages</td><td>None back to other pages</td><td>None back to other pages</td></tr>
+              <tr><td><strong>Phone number</strong></td><td>In the footer</td><td>In the page text</td><td><span class="no">None</span></td><td><span class="no">None</span></td></tr>
+              <tr><td><strong>Buttons</strong></td><td>Only the nine navigation buttons</td><td>None</td><td>A drop-down for each day</td><td>None, only text links</td></tr>
+              <tr><td><strong>Images</strong></td><td>One stock-looking photo of a drink</td><td>Embedded Google Map</td><td>None</td><td>Embedded PDF menu, no food photos</td></tr>
+              <tr><td><strong>Trust signals</strong></td><td>None</td><td>"32 years" buried in a paragraph</td><td>"Lowest regular prices" statement</td><td>Pizza Pit's established brand</td></tr>
+              <tr><td><strong>Forms</strong></td><td>None</td><td>None</td><td>None</td><td>None</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">User experience</div>
+          <h2 class="display h2" style="color: var(--royal)">Three tasks, timed.</h2>
+          <p class="lead">Each of us started on the home page and completed the same three tasks. The Pizza Pit menu took longest because it opens as a PDF that's hard to read.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="task-table">
+            <thead><tr><th scope="col">Team member</th><th scope="col">Find Tuesday's specials</th><th scope="col">Find the address</th><th scope="col">Open the Pizza Pit menu</th></tr></thead>
+            <tbody>
+              <tr><td>Kaden Klein</td><td>11.10 s · 2–3 clicks</td><td>5.05 s · 1 click</td><td>11.91 s · 2 clicks</td></tr>
+              <tr><td>Jack Norby</td><td>4.83 s · 2 clicks</td><td>3.10 s · 1 click</td><td>5.10 s · 2 clicks</td></tr>
+              <tr><td>John Pezley</td><td>4.77 s · 2 clicks</td><td>3.36 s · 1 click</td><td>8.48 s · 2 clicks</td></tr>
+              <tr><td>Jose Velazquez</td><td>7.68 s · 3 clicks</td><td>4.93 s · 2 clicks</td><td>8.56 s · 3 clicks</td></tr>
+              <tr><td>Carlos Rodríguez</td><td>6.16 s · 2 clicks</td><td>2.80 s · 1 click</td><td>4.95 s · 2 clicks</td></tr>
+              <tr class="highlight"><td><strong>Average</strong></td><td><strong>6.91 s · 2.2 clicks</strong></td><td><strong>3.85 s · 1.2 clicks</strong></td><td><strong>7.80 s · 2.2 clicks</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small table-note">Everyone finished every task using the left sidebar on the home page. Times include page loading and reading, so they varied with connection speed.</p>
+      </div>
+    </section>
+
+    <section class="section bg-bone">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Findings</div>
+          <h2 class="display h2" style="color: var(--royal)">What we found.</h2>
+        </div>
+        <div class="findings">
+          <div class="card finding good">
+            <h3>What's working</h3>
+            <ul class="marks">
+              <li><span><strong>It's clearly a bar.</strong> "A Drinking Establishment" under the name tells visitors what Welch is right away.</span></li>
+              <li><span><strong>Navigation from the home page works.</strong> Every team member finished every task using the left sidebar.</span></li>
+              <li><span><strong>The Location page builds trust.</strong> It shows the address, the phone number and a Google Map.</span></li>
+              <li><span><strong>One recognizable color.</strong> The bright blue background, which matches the building, is used on every page.</span></li>
+            </ul>
+          </div>
+          <div class="card finding bad">
+            <h3>What needs fixing</h3>
+            <ul class="marks">
+              <li><span><strong>No reason to choose Welch.</strong> The home page never mentions no cover or the lowest prices in Campustown. That message only appears on the Specials page, and there's no call to action.</span></li>
+              <li><span><strong>Missing contact info and navigation.</strong> The Specials and Food pages have no phone number, and the Location, Specials and Food pages have no navigation back to the rest of the site.</span></li>
+              <li><span><strong>Header only on the home page.</strong> The bar's name and dog logo disappear on every other page.</span></li>
+              <li><span><strong>Looks abandoned.</strong> The Music page shows raw developer code, and the home page's "This Just In..." section is empty.</span></li>
+              <li><span><strong>Hard-to-read menu.</strong> The Pizza Pit menu is an embedded PDF. It was the slowest task, and some of us had to open a separate link to read it.</span></li>
+              <li><span><strong>Doesn't feel safe.</strong> Browsers flag the site as "Not Secure," and some of us could only open it in a private window.</span></li>
+              <li><span><strong>Stock-looking photo.</strong> The only photo looks like stock, not the real bar.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Recommendations</div>
+          <h2 class="display h2" style="color: var(--royal)">What we'd fix, in order.</h2>
+        </div>
+        <ol class="recs">
+          <li>
+            <span class="prio high">High priority</span>
+            <h3>Put name, phone and navigation on every page</h3>
+            <p>A header with the bar's name, a tap-to-call number and links to every page, so no page is a dead end.</p>
+          </li>
+          <li>
+            <span class="prio high">High priority</span>
+            <h3>Say why to choose Welch on the home page</h3>
+            <p>Lead with no cover and the lowest regular prices in Campustown, with a clear "See tonight's specials" button.</p>
+          </li>
+          <li>
+            <span class="prio high">High priority</span>
+            <h3>Remove the Music page code and the empty "This Just In..." box</h3>
+            <p>Two small fixes that stop the site from looking abandoned.</p>
+          </li>
+          <li>
+            <span class="prio medium">Medium priority</span>
+            <h3>Replace the PDF menu with a text menu</h3>
+            <p>A real menu page loads faster, is easy to read on a phone and shows up in search.</p>
+          </li>
+          <li>
+            <span class="prio medium">Medium priority</span>
+            <h3>Use real photos</h3>
+            <p>Show the bar, the staff, the pool tables and the dog mural instead of a stock drink photo.</p>
+          </li>
+          <li>
+            <span class="prio medium">Medium priority</span>
+            <h3>Move trust signals up</h3>
+            <p>"Owned longer than any other bar in Campustown, 32+ years" belongs near the top, not buried on the Location page.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section bg-royal on-dark">
+      <div class="container grid-2">
+        <div class="section-head" style="margin: 0">
+          <div class="eyebrow">Put to work</div>
+          <h2 class="display h2">How our landing page <span class="gold">applies it.</span></h2>
+          <p class="lead">The landing page our ads link to is built around these recommendations, so visitors can do each top task in one tap.</p>
+          <div class="btn-row"><a class="btn btn-gold" href="landing.html">Open the landing page</a></div>
+        </div>
+        <div class="card">
+          <h3>Fixed on the landing page</h3>
+          <ul class="checks">
+            <li><span>A navigation bar and tap-to-call phone number on every screen</span></li>
+            <li><span>"No cover. No catch." and the lowest-prices message right at the top</span></li>
+            <li><span>Tonight's specials one tap away, opening on today's deals</span></li>
+            <li><span>A real photo of a Welch bartender, matching the ads</span></li>
+            <li><span>Served over HTTPS, with no "Not Secure" warning</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-white audit-pager">
+      <div class="container">
+        <div class="pager"><a class="btn btn-outline-dark" href="audit.html">← Audit summary</a><a class="btn btn-blue" href="audit-seo.html">Next: SEO audit →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="stripe" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand-line">
+        <img src="dog-white.png" alt="" width="60" height="35">
+        <div><strong>Welch Ave. Station</strong><br>Digital Marketing class project · Ivy College of Business · Fall 2026</div>
+      </div>
+      <div class="footer-links"><a href="index.html">Home</a> · <a href="audit.html">Audit summary</a> · <a href="audit-ui-ux.html">UI &amp; UX audit</a> · <a href="audit-seo.html">SEO audit</a> · <a href="audit-performance.html">Performance audit</a> · <a href="ads.html">Ads</a> · <a href="landing.html">Landing</a> · <a href="email.html">Email</a></div>
+    </div>
+  </footer>
+  <script src="nav.js"></script>
+</body>
+</html>
